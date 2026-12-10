@@ -1,0 +1,13 @@
+{
+  "corpus_characters": 1115394,
+  "total_tokens": 293591,
+  "unique_tokens_raw": 12385,
+  "vocab_size": 5000,
+  "train_tokens": 234873,
+  "val_tokens": 29359,
+  "test_tokens": 29359,
+  "unk_rate_train": 0.029611747625312403,
+  "unk_rate_test": 0.09295275724650022,
+  "min_freq": 2,
+  "max_vocab": 5000
+}

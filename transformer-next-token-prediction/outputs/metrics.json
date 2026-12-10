@@ -1,0 +1,14 @@
+{
+  "parameters": 1036032,
+  "best_epoch": 6,
+  "best_val_loss": 4.2469994140425325,
+  "test_loss": 4.279598581881923,
+  "test_accuracy": 0.2750477099236641,
+  "test_top5_accuracy": 0.46738685932388224,
+  "test_perplexity": 72.2114472053559,
+  "training_seconds": 762.8141558170319,
+  "epochs_completed": 10,
+  "batch_size": 64,
+  "learning_rate": 0.002,
+  "epochs_planned": 10
+}
