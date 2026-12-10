@@ -1,4 +1,4 @@
-# 🧠 Transformer-Based Next-Token Prediction Using Basic Self-Attention
+#  Transformer-Based Next-Token Prediction Using Basic Self-Attention
 
 A **mini GPT-style language model** written from scratch in PyTorch. It reads the beginning of a
 sentence and predicts the next word, then keeps going autoregressively to generate text.
